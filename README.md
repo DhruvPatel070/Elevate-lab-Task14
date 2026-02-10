@@ -1,6 +1,5 @@
 # Elevate-lab-Task14
 
-
 # Linux Security Hardening – README
 
 ## Overview
