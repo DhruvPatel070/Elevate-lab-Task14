@@ -1,6 +1,6 @@
 # Elevate-lab-Task14
 
-# Linux Security Hardening – README
+# Linux Security Hardening
 
 ## Overview
 This repository documents the security hardening measures applied to a Linux system.  
